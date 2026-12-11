@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#102735">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" hreflang="ko" href="$ko_url">
+  <link rel="alternate" hreflang="en" href="$en_url">
+  <link rel="alternate" hreflang="x-default" href="$ko_url">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://icra27seoul.roboracer.or.kr/assets/hero-seoul.png">
+  <link rel="icon" href="${prefix}assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="${prefix}assets/site.css">
+  <script src="${prefix}assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">$skip</a>
+  <nav class="site-nav" aria-label="$nav_label">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">RoboRacer <span>Korea</span><small>ICRA 2027 · SEOUL</small></a>
+      <div class="site-menu" id="site-menu">$nav_links</div>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="$language_label">$language_switch</div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" hidden>$menu <span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+  </nav>
+  $hero
+  <main id="main" class="container" tabindex="-1">
+    $body
+    <aside class="source-panel" aria-labelledby="source-heading">
+      <h2 id="source-heading">$source_heading</h2>
+      <p>$source_date</p>
+      <ul class="source-links">$source_links</ul>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div><a href="index.html">RoboRacer · ICRA 2027 Seoul</a><p>$footer_about</p><p class="artwork-note">$artwork_note</p></div>
+    <div><a href="https://icra2027-race.roboracer.ai/">$international_label ↗</a><a href="https://www.roboracer.or.kr/">RoboRacer Korea ↗</a><p>© 2027 RoboRacer Korea</p></div>
+  </footer>
+</body>
+</html>

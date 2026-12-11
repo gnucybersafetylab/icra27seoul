@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Generate a standalone, bilingual static site using only Python stdlib."""
+from pathlib import Path
+from string import Template
+from html import escape
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+DOMAIN = "https://icra27seoul.roboracer.or.kr/"
+KEYS = ("index", "about", "timeline", "registration", "resources", "visit", "contact")
+LABELS = {
+    "ko": dict(skip="본문으로 건너뛰기", nav_label="주 메뉴", language_label="언어 선택", menu="메뉴",
+        source_heading="정보 출처와 확인일", source_date="마지막 원문 확인: 2026년 12월 11일 · 일정과 등록 상태는 이후 변경될 수 있습니다.",
+        footer_about="RoboRacer Korea가 제공하는 ICRA 2027 서울 대회 참가 안내입니다.",
+        artwork_note="대표 이미지는 생성형 홍보 이미지이며 실제 경기장이나 트랙 사진이 아닙니다.", international_label="국제 대회 홈페이지"),
+    "en": dict(skip="Skip to content", nav_label="Main navigation", language_label="Select language", menu="Menu",
+        source_heading="Sources and information date", source_date="Sources last checked: December 11, 2026. Dates and registration status may change after this review.",
+        footer_about="ICRA 2027 Seoul participant information maintained by RoboRacer Korea.",
+        artwork_note="The hero is generated promotional art, not a photograph of the actual venue or track.", international_label="International event website"),
+}
+
+def filename(key):
+    return "index.html" if key == "index" else key + ".html"
+
+def build():
+    sources = json.loads((ROOT / "content/sources.json").read_text())
+    template = Template((ROOT / "templates/page.html").read_text())
+    urls = []
+    for lang in ("ko", "en"):
+        data = json.loads((ROOT / f"content/{lang}.json").read_text())
+        assert tuple(data["pages"]) == KEYS, "Locale page order must match KEYS"
+        prefix = "../" if lang == "en" else ""
+        output = ROOT / "en" if lang == "en" else ROOT
+        output.mkdir(exist_ok=True)
+        for key, page in data["pages"].items():
+            rel = "" if key == "index" else filename(key)
+            ko_url = DOMAIN + rel
+            en_url = DOMAIN + "en/" + rel
+            other = "../" + filename(key) if lang == "en" else "en/" + filename(key)
+            if key == "index":
+                other = "../" if lang == "en" else "en/"
+            other_lang = "ko" if lang == "en" else "en"
+            active = f'<span lang="{lang}" aria-current="true">' + ("한국어" if lang == "ko" else "English") + "</span>"
+            alternate = f'<a href="{other}" lang="{other_lang}" hreflang="{other_lang}">' + ("한국어" if lang == "en" else "English") + "</a>"
+            language_switch = alternate + active if lang == "en" else active + alternate
+            nav = []
+            for navkey in KEYS[1:]:
+                current = ' aria-current="page"' if navkey == key else ""
+                nav.append(f'<a href="{filename(navkey)}"{current}>{escape(data["pages"][navkey]["title"])}</a>')
+            if key == "index":
+                eyebrow = "제32회 RoboRacer 자율주행 레이싱 대회" if lang == "ko" else "32ND ROBORACER AUTONOMOUS RACING COMPETITION"
+                city = "ICRA 2027 서울" if lang == "ko" else "ICRA 2027 SEOUL"
+                date_label = "ICRA 학회 기간" if lang == "ko" else "ICRA CONFERENCE DATES"
+                venue = "대한민국 서울 · COEX" if lang == "ko" else "COEX · Seoul, Republic of Korea"
+                timeline = "대회 일정 확인" if lang == "ko" else "Explore the timeline"
+                registration = "참가 안내" if lang == "ko" else "Registration guide"
+                bottom = "RoboRacer Korea 참가 안내" if lang == "ko" else "PARTICIPANT INFORMATION BY ROBORACER KOREA"
+                schedule_note = "세부 경기 일정은 확인 필요" if lang == "ko" else "DETAILED RACE DATES REQUIRE CONFIRMATION"
+                hero = f'''<header class="hero home-hero"><div class="hero-inner"><p class="eyebrow">{eyebrow}</p><h1>RoboRacer<br><span>{city}</span></h1><div class="hero-rule"></div><p class="hero-date-label">{date_label}</p><p class="hero-date">2027. 05. 24. — 05. 28.</p><p class="hero-venue">{venue}</p><div class="actions"><a class="button primary" href="timeline.html">{timeline} →</a><a class="button secondary" href="registration.html">{registration} →</a></div></div><div class="hero-bottom"><span>{bottom}</span><span>{schedule_note}</span></div></header>'''
+            else:
+                eyebrow = "RoboRacer · ICRA 2027 서울" if lang == "ko" else "ROBORACER · ICRA 2027 SEOUL"
+                hero = f'''<header class="hero page-hero"><div class="hero-inner"><p class="eyebrow">{eyebrow}</p><h1>{escape(page["title"])}</h1><div class="hero-rule"></div><p class="hero-subtitle">{escape(page["subtitle"])}</p></div></header>'''
+            source_links = "".join(f'<li><a href="{escape(sources[s]["url"], quote=True)}">{escape(sources[s][lang])} ↗</a></li>' for s in page["sources"])
+            title = ("RoboRacer · ICRA 2027 서울" if lang == "ko" else "RoboRacer · ICRA 2027 Seoul")
+            if key != "index":
+                title = page["title"] + " | " + title
+            body = re.sub(r"\{\{source:([a-z]+)\}\}", lambda match: escape(sources[match.group(1)]["url"], quote=True), page["body"])
+            html = template.substitute(**LABELS[lang], lang=lang, title=escape(title), description=escape(data["description"], quote=True),
+                prefix=prefix, canonical=en_url if lang == "en" else ko_url, ko_url=ko_url, en_url=en_url,
+                nav_links="".join(nav), language_switch=language_switch, hero=hero, body=body, source_links=source_links)
+            (output / filename(key)).write_text(html)
+            urls.append(en_url if lang == "en" else ko_url)
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{url}</loc></url>\n" for url in urls) + "</urlset>\n")
+    print("Generated 14 pages and sitemap.xml")
+
+if __name__ == "__main__":
+    build()

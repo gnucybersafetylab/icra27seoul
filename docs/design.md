@@ -1,0 +1,11 @@
+# ICRA 2027 Seoul RoboRacer Korea site
+
+User approved building a separate Korean/English site after reviewing research on 2026-12-11. Domain: icra27seoul.roboracer.or.kr. Local folder: korea-race27-icra; GitHub repository: gnucybersafetylab/icra27seoul, independent from the main Korea site and PNU27. Scope: original Korea-maintained participant information, source links to the existing international competition site, no invented registration form or finalized race details.
+
+Use the PNU27 navigation, mobile patterns and language pairing, with new Seoul art and midnight/cyan colors. Seven pages per locale: home, about, timeline, registration, resources, visit, contact. Shared static assets, generated HTML from a single template and two locale content files using Python standard library. Outputs deploy without a build requirement. Persistent language choice retains current page.
+
+Facts: 32nd RoboRacer Autonomous Racing Competition, ICRA conference May 24–28 2027, COEX Seoul. Event track location/format pending. Competition timeline lists Feb 4 registration opening, Apr 18 closing, May 25–28 activity; ICRA general competition notice says May 25–27. ICRA competition description mentions 3D off-road multi-agent racing, while international site describes time trials/head-to-head; event rules still TBD. Registration page says Closed despite future timeline. Show discrepancies plainly with sources, not as settled details or an open signup.
+
+Keep team participation open to all as international FAQ states, including solo teams; do not copy PNU university-only limits or HWP form. Registration material references video + hardware list, conference registration separate. No published local organizer phone, invented fees, awards, visitor transport specifics or fake countdowns. Contact links international contact and conference competition secretariat. Hero is conceptual promotional art, not a track/venue photograph.
+
+Implementation choices: reuse locally hosted CSS/mobile navigation, create fresh bilingual content and generator, source review date visible, static Pages branch/root publishing, preview using already allowed free TCP port 3002. Local git initialization; remote publication and DNS are separate from this preview.

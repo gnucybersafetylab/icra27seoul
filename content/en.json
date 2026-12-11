@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "description": "RoboRacer Korea participant guide to the 32nd RoboRacer competition at ICRA 2027 in Seoul. Conference: May 24–28, COEX. Explore schedules, registration, rules and travel information.",
+  "pages": {
+    "index": {
+      "title": "Home",
+      "subtitle": "The 32nd RoboRacer competition in Seoul",
+      "body": "<section class=\"quick-facts\" aria-label=\"Event highlights\"><div><span>CONFERENCE DATES</span><strong>May 24–28, 2027</strong><p>RoboRacer race dates require confirmation</p></div><div><span>VENUE</span><strong>COEX, Seoul</strong><p>Race hall and booth details to be announced</p></div><div><span>GET READY</span><strong>Your team. Your car.</strong><p>Solo teams welcome · Bring your own vehicle</p></div></section><section><p class=\"eyebrow\">AUTONOMOUS RACING IN SEOUL</p><h2>Your algorithms.<br>A new stage in Seoul.</h2><div class=\"split-section\"><p class=\"lead\">The 32nd RoboRacer Autonomous Racing Competition comes to Seoul with ICRA 2027.</p><div><p>Bring perception, planning and control to the track. RoboRacer Korea brings together event updates and preparation resources in Korean and English.</p><a class=\"text-link\" href=\"about.html\">Explore the event →</a></div></div></section><aside class=\"notice\"><h2>Check the latest notices before planning.</h2><p>The international site lists a provisional timeline, but race dates, format and registration status differ between published pages. See the source comparisons in our <a href=\"timeline.html\">timeline</a> and <a href=\"registration.html\">registration guide</a>.</p></aside><section class=\"route-section\"><p class=\"eyebrow\">THREE WAYS TO GET READY</p><h2>Start with what matters.</h2><div class=\"resource-grid three-up\"><a class=\"resource-card route-card\" href=\"timeline.html\"><span class=\"resource-number\">01 / TIMELINE</span><h3>When should we prepare?</h3><p>Explore provisional registration dates and the on-site plan.</p><span class=\"text-link\">View timeline →</span></a><a class=\"resource-card route-card\" href=\"registration.html\"><span class=\"resource-number\">02 / PARTICIPATE</span><h3>How can we enter?</h3><p>Check eligibility, vehicle preparation and submission materials.</p><span class=\"text-link\">Registration guide →</span></a><a class=\"resource-card route-card\" href=\"resources.html\"><span class=\"resource-number\">03 / PREPARE</span><h3>What should we build?</h3><p>Review general rules and event-specific announcements.</p><span class=\"text-link\">Explore resources →</span></a></div></section><section class=\"application-strip\"><div><p class=\"eyebrow\">ORIGINAL EVENT INFORMATION</p><h2>Stay connected to the international event.</h2><p>Use the international website for current registration procedures and confirmed rules.</p></div><a class=\"button dark\" href=\"{{source:international}}\">International event website ↗</a></section>",
+      "sources": [
+        "international",
+        "icra",
+        "faq"
+      ]
+    },
+    "about": {
+      "title": "About",
+      "subtitle": "Event overview and information to confirm",
+      "body": "<section><p class=\"eyebrow\">EVENT OVERVIEW</p><h2>32nd RoboRacer<br>Autonomous Racing Competition</h2><dl class=\"detail-list\"><div><dt>Event</dt><dd>32nd RoboRacer Autonomous Racing Competition</dd></div><div><dt>Conference</dt><dd>IEEE International Conference on Robotics and Automation 2027</dd></div><div><dt>Conference dates</dt><dd>May 24 (Mon)–28 (Fri), 2027</dd></div><div><dt>Venue</dt><dd>COEX, Seoul · Exact race location to be announced</dd></div><div><dt>Eligibility</dt><dd>Teams of all experience levels · Solo teams are welcome</dd></div></dl></section><aside class=\"notice\"><h2>The race format awaits final confirmation.</h2><p>ICRA describes 3D off-road multi-agent racing, while the international event homepage describes time trials and head-to-head racing. The event-specific rules still mark the race format as to be announced. Follow the latest event notice before treating either description as final.</p></aside><section><p class=\"eyebrow\">TECHNOLOGY & CHALLENGE</p><h2>Bring perception, planning and control together.</h2><p>Prepare and test autonomous algorithms on a physical car. The international event homepage introduces 1/10-scale vehicles. Check both the general rules and event-specific rules for the final vehicle and track requirements.</p><a class=\"text-link\" href=\"resources.html\">Rules and preparation resources →</a></section><section><p class=\"eyebrow\">INTERNATIONAL ORGANIZERS</p><h2>Organizers listed by the international event</h2><p class=\"organizer-names\">Rahul Mangharam · Johannes Betz · Ahmad Amine · Cedric Hollande · Jin Hyun Kim · Seung-Hyun Kong · Cheolhyeon Kwon · Jeongsang Ryu · Yon Vanommeslaeghe</p><p class=\"caption\">Names are from the international event website. Refer to the original for affiliations and roles.</p><a class=\"text-link\" href=\"{{source:international}}\">View the original organizer list ↗</a></section>",
+      "sources": [
+        "international",
+        "icra",
+        "eventrules",
+        "faq"
+      ]
+    },
+    "timeline": {
+      "title": "Timeline",
+      "subtitle": "Provisional dates and schedule checks",
+      "body": "<aside class=\"notice\"><h2>Provisional dates · A discrepancy to check.</h2><p>ICRA’s general competition notice lists May 25–27. The international RoboRacer timeline includes finals on May 28. The dates below reproduce the provisional event timeline; confirm the latest organizer guidance before booking travel or planning attendance.</p></aside><section><p class=\"eyebrow\">INTERNATIONAL EVENT TIMELINE</p><h2>From preparation to race day</h2><ol class=\"timeline\"><li><div class=\"timeline-date\"><time datetime=\"2027-02-04\">02.04<span>2027</span></time></div><div><h3>Registration opens</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-03-23\">03.23<span>2027</span></time></div><div><h3>Orientation 1 · Rules overview</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-04-18\">04.18<span>2027</span></time></div><div><h3>Registration closes</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-04-20\">04.20<span>2027</span></time></div><div><h3>Orientation 2 · Track and team training</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-05-25\">05.25<span>2027</span></time></div><div><h3>On-site registration and practice</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-05-26\">05.26<span>2027</span></time></div><div><h3>Practice</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-05-27\">05.27<span>2027</span></time></div><div><h3>Qualification time trials</h3></div></li><li><div class=\"timeline-date\"><time datetime=\"2027-05-28\">05.28<span>2027</span></time></div><div><h3>Head-to-head tournament and awards</h3></div></li></ol><p class=\"caption\">Both orientations are listed as 11:00–12:00 ET in the original, not Korean time. Check the organizer notice for your local meeting time. The timeline is subject to change.</p></section><section><p class=\"eyebrow\">RACE-DAY SCHEDULE</p><h2>Detailed times will be announced later.</h2><p>The international Schedule page does not yet provide a detailed timetable.</p><a class=\"text-link\" href=\"{{source:schedule}}\">Check the original race-day schedule ↗</a></section>",
+      "sources": [
+        "timeline",
+        "calendar",
+        "schedule"
+      ]
+    },
+    "registration": {
+      "title": "Registration",
+      "subtitle": "Eligibility and registration preparation",
+      "body": "<aside class=\"notice\"><h2>Check the current registration status.</h2><p>The international timeline lists February 4 for opening and April 18 for closing, but the registration page currently displays “Registration Closed.” Check the latest organizer notice for availability and the actual procedure.</p></aside><section><p class=\"eyebrow\">PREPARE TO PARTICIPATE</p><h2>Registration guide</h2><dl class=\"detail-list\"><div><dt>Eligibility</dt><dd>All experience levels welcome · Solo teams allowed</dd></div><div><dt>Your vehicle</dt><dd>Build and bring your own car, compliant with general and event-specific rules</dd></div><div><dt>Supporting materials</dt><dd>The international registration page requests an autonomous-driving video demonstration and a hardware list</dd></div><div><dt>Conference entry</dt><dd>Consult the separate ICRA conference registration information</dd></div></dl><div class=\"actions\"><a class=\"button dark\" href=\"{{source:registration}}\">International registration guide ↗</a><a class=\"button outline\" href=\"{{source:conference}}\">ICRA conference registration ↗</a></div></section><section><p class=\"eyebrow\">BEFORE YOU REGISTER</p><h2>What to prepare</h2><ol class=\"steps\"><li><h3>Prepare the team and vehicle</h3><p>Plan your team and car, then check the applicable rule version and event-specific conditions.</p></li><li><h3>Prepare the video and hardware list</h3><p>Follow the format and deadline in the official registration procedure. This information site has no separate submission form.</p></li><li><h3>Check event and conference registration</h3><p>Confirm how preliminary registration, team approval and conference entry relate to each other. This page neither accepts applications nor confirms participation.</p></li></ol></section><section><p class=\"eyebrow\">CONFERENCE ATTENDANCE</p><h2>ICRA registration and accommodation</h2><p>ICRA lists an expected conference registration opening in early February 2027. Do not assume that conference fees and competition fees are equivalent; check the relevant category and badge requirements. The international event guide states that participants arrange and pay for their own accommodation.</p></section>",
+      "sources": [
+        "registration",
+        "timeline",
+        "faq",
+        "conference"
+      ]
+    },
+    "resources": {
+      "title": "Resources",
+      "subtitle": "Draft rules and event-specific notices",
+      "body": "<aside class=\"notice\"><h2>The general rules are a draft.</h2><p>The current general rule document is marked “3.2026-draft.” Event-specific rules may supplement or override it. Do not treat draft numerical limits or cost estimates as final requirements for Seoul 2027.</p></aside><section><p class=\"eyebrow\">RACE RESOURCES</p><h2>Read the source rules together.</h2><div class=\"resource-grid\"><article class=\"resource-card\"><span class=\"resource-number\">01 / GENERAL RULES</span><h3>RoboRacer general rules</h3><p>Common vehicle and event requirements. Check the version and draft status.</p><a class=\"text-link\" href=\"{{source:rules}}\">RoboRacer general rules (draft) ↗</a></article><article class=\"resource-card\"><span class=\"resource-number\">02 / EVENT RULES</span><h3>ICRA 2027 event rules</h3><p>The race location, track details and race format remain to be announced.</p><a class=\"text-link\" href=\"{{source:eventrules}}\">Event-specific competition rules ↗</a></article><article class=\"resource-card\"><span class=\"resource-number\">03 / BUILD & LEARN</span><h3>Starting your first build</h3><p>Find vehicle build and autonomous driving resources in the international getting-started guide.</p><a class=\"text-link\" href=\"{{source:gettingstarted}}\">International getting-started resources ↗</a></article><article class=\"resource-card\"><span class=\"resource-number\">04 / QUESTIONS & UPDATES</span><h3>FAQ and announcements</h3><p>The international FAQ links to participant questions and the Slack announcement community.</p><a class=\"text-link\" href=\"{{source:faq}}\">International event FAQ ↗</a></article></div></section>",
+      "sources": [
+        "rules",
+        "eventrules",
+        "gettingstarted",
+        "faq"
+      ]
+    },
+    "visit": {
+      "title": "Visit Seoul",
+      "subtitle": "COEX and on-site preparation",
+      "body": "<section><p class=\"eyebrow\">SEE YOU IN SEOUL</p><h2>ICRA 2027 · COEX</h2><dl class=\"detail-list\"><div><dt>Conference venue</dt><dd>COEX, Seoul</dd></div><div><dt>Address</dt><dd>513 Yeongdong-daero, Gangnam-gu, Seoul, Republic of Korea</dd></div><div><dt>Public transport</dt><dd>The official ICRA venue guide lists access via subway lines 2 and 9.</dd></div><div><dt>Race location</dt><dd>RoboRacer hall, booth and on-site check-in details await confirmation</dd></div></dl><a class=\"text-link\" href=\"{{source:venue}}\">Official venue and directions ↗</a></section><section><p class=\"eyebrow\">PLAN YOUR VISIT</p><h2>Before you travel</h2><div class=\"resource-grid\"><article class=\"resource-card\"><h3>Dates and accommodation</h3><p>ICRA runs May 24–28. Published sources differ on the RoboRacer final date; confirm your race schedule before booking accommodation or return travel.</p><a class=\"text-link\" href=\"timeline.html\">Review schedule differences →</a></article><article class=\"resource-card\"><h3>Visa and invitation letters</h3><p>Check entry-document requirements and invitation-letter conditions with the official ICRA guide. This site does not determine visa eligibility or issue letters.</p><a class=\"text-link\" href=\"{{source:visa}}\">ICRA visa and invitation-letter information ↗</a></article></div></section>",
+      "sources": [
+        "venue",
+        "visa",
+        "timeline",
+        "calendar"
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Contacts and original announcements",
+      "body": "<section><p class=\"eyebrow\">CONTACT & UPDATES</p><h2>Find the right contact for your question.</h2><div class=\"resource-grid\"><article class=\"resource-card\"><span class=\"resource-number\">INTERNATIONAL EVENT</span><h3>Participation and registration</h3><p>Contact published on the international registration page. Ask about registration status and submission procedures.</p><a class=\"text-link\" href=\"mailto:contact@roboracer.ai\">contact@roboracer.ai</a></article><article class=\"resource-card\"><span class=\"resource-number\">ICRA COMPETITIONS</span><h3>Conference competition inquiries</h3><p>Competition contact published in ICRA’s Call for Competition.</p><a class=\"text-link\" href=\"mailto:competition@icra2027.kr\">competition@icra2027.kr</a></article></div></section><section><p class=\"eyebrow\">ORIGINAL ANNOUNCEMENTS</p><h2>Follow the event’s announcement channels.</h2><p>The international FAQ directs participants to Slack for updates and questions. Use the current invite in the FAQ, since invitation links can expire.</p><a class=\"text-link\" href=\"{{source:faq}}\">International FAQ and Slack information ↗</a></section><section><p class=\"eyebrow\">ROBORACER KOREA</p><h2>Participant information in Korean and English</h2><p>This participant information site is maintained by RoboRacer Korea. Consult both the international event website and ICRA announcements as you prepare.</p><a class=\"text-link\" href=\"{{source:korea}}\">RoboRacer Korea website ↗</a></section>",
+      "sources": [
+        "registration",
+        "calendar",
+        "faq",
+        "korea"
+      ]
+    }
+  }
+}

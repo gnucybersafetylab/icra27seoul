@@ -10,11 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://icra27seoul.roboracer.or.kr/"
 KEYS = ("index", "about", "timeline", "registration", "resources", "visit", "contact")
 LABELS = {
-    "ko": dict(skip="본문으로 건너뛰기", nav_label="주 메뉴", language_label="언어 선택", menu="메뉴",
+    "ko": dict(skip="본문으로 건너뛰기", nav_label="주 메뉴", home_label="대회 홈", language_label="언어 선택", menu="메뉴",
         source_heading="정보 출처와 확인일", source_date="마지막 원문 확인: 2026년 12월 11일 · 일정과 등록 상태는 이후 변경될 수 있습니다.",
         footer_about="RoboRacer Korea가 제공하는 ICRA 2027 서울 대회 참가 안내입니다.",
         artwork_note="대표 이미지는 생성형 홍보 이미지이며 실제 경기장이나 트랙 사진이 아닙니다.", international_label="국제 대회 홈페이지"),
-    "en": dict(skip="Skip to content", nav_label="Main navigation", language_label="Select language", menu="Menu",
+    "en": dict(skip="Skip to content", nav_label="Main navigation", home_label="Event home", language_label="Select language", menu="Menu",
         source_heading="Sources and information date", source_date="Sources last checked: December 11, 2026. Dates and registration status may change after this review.",
         footer_about="ICRA 2027 Seoul participant information maintained by RoboRacer Korea.",
         artwork_note="The hero is generated promotional art, not a photograph of the actual venue or track.", international_label="International event website"),
@@ -66,6 +66,8 @@ def build():
             if key != "index":
                 title = page["title"] + " | " + title
             body = re.sub(r"\{\{source:([a-z]+)\}\}", lambda match: escape(sources[match.group(1)]["url"], quote=True), page["body"])
+            if key == "index":
+                body += '<section class="community-identity"><a class="identity-emblem" href="https://www.roboracer.or.kr/" aria-label="RoboRacer Korea"><img src="assets/roboracer-emblem.png" alt="RoboRacer Korea" width="1024" height="1024" loading="lazy"></a><div><p class="eyebrow">BUILD. RACE. RESEARCH.</p><h2>RoboRacer와 함께하는 자율주행 레이스</h2><p>국내 대회, 제작·학습 자료와 연구 소식을 함께 만나보세요.</p><a class="text-link" href="https://www.roboracer.or.kr/">RoboRacer Korea 살펴보기 ↗</a></div></section>' if lang == "ko" else '<section class="community-identity"><a class="identity-emblem" href="https://www.roboracer.or.kr/" aria-label="RoboRacer Korea"><img src="../assets/roboracer-emblem.png" alt="RoboRacer Korea" width="1024" height="1024" loading="lazy"></a><div><p class="eyebrow">BUILD. RACE. RESEARCH.</p><h2>Part of the RoboRacer community</h2><p>Discover races, learning resources and research across Korea.</p><a class="text-link" href="https://www.roboracer.or.kr/">Explore RoboRacer Korea ↗</a></div></section>'
             html = template.substitute(**LABELS[lang], lang=lang, title=escape(title), description=escape(data["description"], quote=True),
                 prefix=prefix, canonical=en_url if lang == "en" else ko_url, ko_url=ko_url, en_url=en_url,
                 nav_links="".join(nav), language_switch=language_switch, hero=hero, body=body, source_links=source_links)
